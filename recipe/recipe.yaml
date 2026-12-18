@@ -1,5 +1,5 @@
 context:
-  version: "0.6.0"
+  version: "0.7.0"
 
 package:
   name: typst-lilaq
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/lilaq-project/lilaq/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 8250843a53f2743408ce2bb7e18592c8b2c23fbd7aba4be688e491a5aae389eb
+  sha256: 23247a378b2a8ccdd739d28d1cff4a845ddd95ae8844c8ba473a9b7c6e307ba9
 
 build:
   number: 0
